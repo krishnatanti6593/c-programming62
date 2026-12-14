@@ -1,0 +1,39 @@
+
+#include <stdio.h>
+
+struct Address {
+    char city[30];
+    int pin;
+};
+
+struct Student {
+    int roll;
+    char name[30];
+    struct Address add;
+};
+
+int main() {
+
+    struct Student s1;
+
+    printf("Enter roll: ");
+    scanf("%d", &s1.roll);
+
+    printf("Enter name: ");
+    scanf("%29s", s1.name);
+
+    printf("Enter city: ");
+    scanf("%29s", s1.add.city);
+
+    printf("Enter PIN: ");
+    scanf("%d", &s1.add.pin);
+
+    printf("\nStudent Details\n");
+
+    printf("Roll: %d\n", s1.roll);
+    printf("Name: %s\n", s1.name);
+    printf("City: %s\n", s1.add.city);
+    printf("PIN: %d\n", s1.add.pin);
+
+    return 0;
+}
